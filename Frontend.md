@@ -1,7 +1,7 @@
 # 🎨 Frontend — Bolha Digital
 
 Este é o frontend da aplicação **Bolha Digital**, uma rede social que promove boas ações e interações saudáveis.  
-A interface é construída com **ReactJS**, utilizando rotas com **React Router**, estilização com **React Bootstrap** e contexto para autenticação.
+A interface é construída com **ReactJS**, utilizando rotas com **React Router** e contexto para autenticação.
 
 ---
 
