@@ -17,3 +17,11 @@ A API é construída com **Node.js**, **Express** e **MongoDB**, com autenticaç
 | `nodemon`        | Reinício automático do servidor durante o desenvolvimento              |
 
 ---
+
+## ▶️ Como iniciar o projeto
+
+Para rodar o backend localmente:
+
+```bash
+npm install
+nodemon server,js ou node server.js
