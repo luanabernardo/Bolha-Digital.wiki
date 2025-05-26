@@ -24,4 +24,4 @@ Para rodar o backend localmente:
 
 ```bash
 npm install
-nodemon server,js ou node server.js
+nodemon server.js ou node server.js
