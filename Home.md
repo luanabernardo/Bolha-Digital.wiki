@@ -1,4 +1,4 @@
-# 🌐 Bem-vindo ao Bolha Digital
+# Bem-vindo ao Bolha Digital 
 
 Seja muito bem-vindo(a) à **Bolha Digital** — uma rede social com um propósito transformador:  
 **espalhar o bem, promover conexões saudáveis e valorizar o que realmente importa.**
